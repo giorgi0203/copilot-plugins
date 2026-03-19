@@ -1,0 +1,22 @@
+{
+  "name": "copilot-plugins",
+  "metadata": {
+    "description": "Custom Copilot plugins collection",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "Your Name",
+    "email": "you@example.com"
+  },
+  "plugins": [
+    {
+      "name": "my-plugin",
+      "source": "./plugins/my-plugin",
+      "description": "Example plugin with skill, agent, and MCP server.",
+      "version": "1.0.0",
+      "skills": [
+        "./skills/code-reviewer"
+      ]
+    }
+  ]
+}

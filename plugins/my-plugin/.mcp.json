@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "my-plugin-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@anthropic-ai/mcp-server-example@latest"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
